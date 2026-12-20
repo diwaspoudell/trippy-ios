@@ -92,7 +92,7 @@ struct CitySearchSheet: View {
                     VStack(alignment: .leading) { Text(c.name).foregroundStyle(Color.primary); Text(c.region).font(.caption).foregroundStyle(.secondary) }
                 }
             }
-            .overlay { if results.isEmpty { ContentUnavailableView(note.isEmpty ? "Search a city" : note, systemImage: "building.2", description: Text("For example Lisbon or Kyoto.")) } }
+            .overlay { if results.isEmpty { ContentUnavailableView(note.isEmpty ? "Search a city" : note, systemImage: "building.2", description: Text("For example Lisbon or Porto.")) } }
             .searchable(text: $q, placement: .navigationBarDrawer(displayMode: .always), prompt: "City or town")
             .task(id: q) {
                 guard q.count >= 2 else { results = []; return }
